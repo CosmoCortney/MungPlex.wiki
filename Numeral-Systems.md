@@ -1,5 +1,3 @@
-# Numeral Systems
-
 A numeral system is a method for expressing numbers that defines how numbers are visualized by their base. In computer science, the base of a number indicates how many different digits one place of a number can have.
 
 - [Base](#base)
