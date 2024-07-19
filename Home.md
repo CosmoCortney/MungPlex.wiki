@@ -1,0 +1,24 @@
+Welcome to the MungPlex wiki!
+
+Here you can find all relevant information to learn about game hacking and MungPlex!
+
+- MungPlex
+  - Windows
+    - Connection
+    - Logging
+    - Search
+    - Cheats
+    - Pointer Search
+    - Watch & Control
+    - Memory Viewer
+    - Data Conversion
+    - Process Information
+    - Settings
+  - Computer Science for Game Hacking
+    - Numeral Systems
+    - Data Types
+    - Endianness
+    - Processes
+    - Memory Types
+  - Generic Game Hacking
+  - Hacking Specific Systems with MungPlex
