@@ -16,7 +16,7 @@ Here you can find all relevant information to learn about game hacking and MungP
     - Settings
   - Computer Science for Game Hacking
     - [Numeral Systems](https://github.com/CosmoCortney/MungPlex/wiki/Numeral-Systems)
-    - Data Types
+    - [Data Types](https://github.com/CosmoCortney/MungPlex/wiki/Data-Types)
     - Endianness
     - Binary Operations
     - Processes
