@@ -2,7 +2,7 @@ A data type describes how a certain object is interpreted and what kind of value
 
 - [Primitive Types](#primitivetypes)
   - [Integers](#integers)
-  - [Floating Point]()
+  - [Floating Point](#floatingpoint)
   - [Boolean]()
   - [Pointers]()
   - [Primitive Arrays]()
@@ -18,17 +18,90 @@ A data type describes how a certain object is interpreted and what kind of value
 
 <a name="integers"></a>
 ## Integers
-Integers (also referred to as whole numbers or natural numbers) are variables that represent a number without a fraction. These numbers can be either signed or unsigned. Unsigned integers can hold any value between 0 and 2 raised to the power of their bit size (z) minus 1 (2<sup>z</sup> - 1). Signed integers represent values within the range of -(2<sup>z-1</sup>) to 2<sup>z-1</sup>-1. Integers come in different lengths. The table below visualizes the lengths of integers, their ranges, and their type names.
+Integers (also known as whole numbers or natural numbers) are variables that represent a number without a fraction. These numbers can be either signed or unsigned. Unsigned integers can hold any value between 0 and 2 raised to the power of their bit size (z) minus 1 (2<sup>z</sup> - 1). Signed integers represent values within the range of -(2<sup>z-1</sup>) to 2<sup>z-1</sup>-1. Since integers come in different lengths, the table below contrasts different types of integers by their lengths, ranges, and type names.
 
 | Common Names | Bits | Bytes | Range (scientific, dec, hex) | Usage Examples |
 | ---- | ---- | ---- | ---- | ---- | 
 | byte, char, int8, i8 | 8 | 1 | -(2<sup>7</sup>-1) to 2<sup>7</sup>-1<br> -128 to 127<br> 0x00 - 0xFF | lap counter, health points, item count, ammo, etc |
 | unsigned char, uint8, u8 | 8 | 1 | 2<sup>8</sup>-1<br> 0 to 255<br> 0x00 - 0xFF | lap counter, health points, item count, ammo, etc |
 | char (Java, C#), wchar (wide char), short, halfword, int16, i16 | 16 | 2 | -(2<sup>15</sup>) to 2<sup>15</sup>-1<br> −32,768 to 32,767<br> 0x0000 - 0xFFFF | item count, ammo, money, etc |
-| unsigned char (Java, C#), unsigned short, halfword, uint16, u16 | 16 | 2 | 2<sup>16</sup>-1<br> 0 to 65,535<br> 0x0000 - 0xFFFF | item count, ammo, money, etc |
-| int, long, word, int32, i32 | 32 | 4 | -(2<sup>31</sup>) to 2<sup>31</sup>-1<br> −2,147,483,648 to 2,147,483,647<br> 0x00000000 - 0xFFFFFFFF | item count, etc |
-| unsigned int, unsigned long, word, uint32, u32 | 32 | 4 | 2<sup>32</sup>-1<br> 0 to 4,294,967,295<br> 0x0000000000000000 - 0xFFFFFFFFFFFFFFFF | item count, etc |
+| unsigned char (Java, C#), unsigned short, halfword, uint16, u16 | 16 | 2 | 2<sup>16</sup>-1<br> 0 to 65,535<br> 0x0000 - 0xFFFF | item count, ammo, money, rotation, etc |
+| int, long, word, int32, i32 | 32 | 4 | -(2<sup>31</sup>) to 2<sup>31</sup>-1<br> −2,147,483,648 to 2,147,483,647<br> 0x00000000 - 0xFFFFFFFF | item count, time etc |
+| unsigned int, unsigned long, word, uint32, u32 | 32 | 4 | 2<sup>32</sup>-1<br> 0 to 4,294,967,295<br> 0x0000000000000000 - 0xFFFFFFFFFFFFFFFF | item count, time, etc |
 | long long, doubleword, int64, i64 | 64 | 8 | -(2<sup>63</sup>) to 2<sup>63</sup>-1<br> −9,223,372,036,854,775,808 to 9,223,372,036,854,775,807<br> 0x00000000 - 0xFFFFFFFF | item count, etc |
 | unsigned long long, doubleword, uint64, u64 | 64 | 8 | 2<sup>64</sup>-1<br> 0 to 18,446,744,073,709,551,615<br> 0x0000000000000000 - 0xFFFFFFFFFFFFFFFF | item count, etc |
 
 Integers are chosen by the expected value range during the programming process.
+
+<a name="floatingpoint"></a>
+## Floating Point
+Floating point types are used to represent numbers that have a fraction (also known as real numbers). These types are used for operations that require precision and can represent a wide range of values, including very small numbers and very large ones integers cannot represent. There're two common floating point types: single precision (float) and double precision (double). A floating point value consists of a sign bit, bits to express the exponent, and bits for the mantissa to represent the fraction. The single precision floating point type has a width of 32 bits. Its double precision counterpart consists of 64 bits. The table below explains the length of each part of the float and value range.
+
+| Common Names | Bits | Bytes | Range | Usage Examples |
+| ---- | ---- | ---- | -------- | ---- | 
+| float, single, float32, f32 | 32 | 4 | 1.175 * 10<sup>-38</sup> to 3.4 * 10 <sup>38</sup> | energy bars, scale, position, rotation, time, velocity, gravity, HDR color values, pitch (SFX, BGM), aspect ratio, audio volume, etc |
+| double, float64, f64 | 64 | 8 | 2.225 * 10<sup>-308</sup> to 1.798 * 10<sup>308</sup> | scale, position, rotation, time, item count (Idle/Clicker games) etc |
+
+### Identifying Floating Point Values
+Viewing raw data within a memory viewer or from a memory dump makes recognizing data types difficult. However, floating point values always follow a specific pattern, making them fairly easy to spot. If a sequence of 32 bits (4 bytes) suits the ranges of 0x3A800000 to 0x46000000 or 0xBA800000 to 0xC6000000, and starts at an address that is a multiple of 4, it is most likely a 32-bit floating point value. For 64-bit floating point values, the ranges are 0x3F60000000000000 to 0x40C0000000000000 and 0xBF60000000000000 to 0xC0C0000000000000.
+
+If the binary data originates from a little-endian program, remember that the byte order is reversed.
+
+Here's a list of some floating point values in their hex representation that may occur: 
+
+| Value | Single Precision | Double Precision |
+| ----- | ----- | ----- |
+| -16.0 | 0xC1800000 | 0xC030000000000000 |
+| -8.0 | 0xC1000000 | 0xC020000000000000 |
+| -5.0 | 0xC0A00000 | 0xC014000000000000 |
+| -4.0 | 0xC0800000 | 0xC010000000000000 |
+| -3.0 | 0xC0400000 | 0xC008000000000000 |
+| -2.0 | 0xC0000000 | 0xC000000000000000 |
+| -1.5 | 0xBFC00000 | 0xBFF8000000000000 |
+| -1.0 | 0xBF800000 | 0xBFF0000000000000 |
+| -0.75 | 0xBF400000 | 0xBFE8000000000000 |
+| -0.5 | 0xBF000000 | 0xBFE0000000000000 |
+| -0.25 | 0xBE800000 | 0xBFD0000000000000 |
+| -0.2 | 0xBE4CCCCD | 0xBFC999999999999A |
+| -0.125 | 0xBE000000 | 0xBFC0000000000000 |
+| -0.1 | 0xBDCCCCCD | 0xBFB999999999999A |
+| -0.01 | 0xBC23D70A | 0xBF847AE147AE147B |
+| 0.001 | 0x3A83126F | 0x3F50624DD2F1A9FC |
+| 0.01 | 0x3C23D70A | 0x3F847AE147AE147B |
+| 0.1 | 0x3DCCCCCD | 0x3FB999999999999A |
+| 0.125 | 0x3E000000 | 0x3FC0000000000000 |
+| 0.2 | 0x3E4CCCCD | 0x3FC999999999999A |
+| 0.25 | 0x3E800000 | 0x3FD0000000000000 |
+| 0.33333334 | 0x3EAAAAAB | 0x3FD5555555555555 |
+| 0.5 | 0x3F000000 | 0x3FE0000000000000 |
+| 0.75 | 0x3F400000 | 0x3FE8000000000000 |
+| 1.0 | 0x3F800000 | 0x3FF0000000000000 |
+| 1.5 | 0x3FC00000 | 0x3FF8000000000000 |
+| 2.0 | 0x40000000 | 0x4000000000000000 |
+| 3.0 | 0x40400000 | 0x4008000000000000 |
+| 4.0 | 0x40800000 | 0x4010000000000000 |
+| 5.0 | 0x40A00000 | 0x4014000000000000 |
+| 8.0 | 0x41000000 | 0x4020000000000000 |
+| 10.0 | 0x41200000 | 0x4024000000000000 |
+| 12.0 | 0x41400000 | 0x4028000000000000 |
+| 16.0 | 0x41800000 | 0x4030000000000000 |
+| 20.0 | 0x41A00000 | 0x4034000000000000 |
+| 32.0 | 0x42000000 | 0x4040000000000000 |
+| 64.0 | 0x42800000 | 0x4050000000000000 |
+| 100.0 | 0x42C80000 | 0x4059000000000000 |
+| 128.0 | 0x43000000 | 0x4060000000000000 |
+| 200.0 | 0x43480000 | 0x4069000000000000 |
+| 256.0 | 0x43800000 | 0x4070000000000000 |
+| 512.0 | 0x44000000 | 0x4080000000000000 |
+| 1000.0 | 0x447A0000 | 0x408F400000000000 |
+| 1024.0 | 0x44800000 | 0x4090000000000000 |
+| 2048.0 | 0x45000000 | 0x40A0000000000000 |
+| 4096.0 | 0x45800000 | 0x40B0000000000000 |
+| 8192.0 | 0x46000000 | 0x40C0000000000000 |
+
+
+### Loss of Precision
+Since a 32-bit floating point value can represent larger numbers than a 32-bit integer, it comes with a loss in precision. This loss is most likely irrelevant for small values. However, adding 1.0 to a very large floating point number may result in no noticeable difference. Values with an infinite fraction will be rounded at some point. For example, 1/3 is not 0.̅3 (an infinitely repeating fraction) but 0.33333334.
+
+### More Floating Point Types
+There're more floating point types besides those with single and double precision. In graphic processing and neural networks, 8-bit (mini-float) and 16-bit (half precision) floating point types are used. Banking software often relies on 86-bit or even 128-bit floating point types where precision is crucial.
