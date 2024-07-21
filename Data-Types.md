@@ -3,7 +3,7 @@ A data type describes how a certain object is interpreted and what kind of value
 - [Primitive Types](#primitivetypes)
   - [Integers](#integers)
   - [Floating Point](#floatingpoint)
-  - [Boolean]()
+  - [Boolean](#boolean)
   - [Pointers]()
   - [Primitive Arrays]()
     - [Floating Point Arrays]()
@@ -108,3 +108,8 @@ Since a 32-bit floating point value can represent larger numbers than a 32-bit i
 
 ### More Floating Point Types
 There're more floating point types besides those with single and double precision. In graphic processing and neural networks, 8-bit (mini-float) and 16-bit (half precision) floating point types are used. Banking software often relies on 86-bit or even 128-bit floating point types where precision is crucial.
+
+<a name="boolean"></a>
+## Boolean
+A Boolean value is a value that only knows two different states: false and true. These are used to check if certain conditions or requirements are fulfilled to control the program flow accordingly. Even though only one bit of a Boolean value is used, it occupies an entire byte (8 bits) in memory because a byte is the smallest addressable unit. In a memory viewer or memory dump file Boolean values always appear as bytes of either 0x00 or 0x01. However, not every value being 0x00 or 0x01 is a Boolean since these values are common for integers as well!
+
