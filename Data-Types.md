@@ -4,7 +4,7 @@ A data type describes how a certain object is interpreted and what kind of value
   - [Integers](#integers)
   - [Floating Point](#floatingpoint)
   - [Boolean](#boolean)
-  - [Pointers]()
+  - [Pointers](#pointers)
   - [Primitive Arrays]()
     - [Floating Point Arrays]()
     - [DIP Switches]()
@@ -107,9 +107,19 @@ Anything above the Inf and -Inf range is NaN (Not a Number).
 Since a 32-bit floating point value can represent larger numbers than a 32-bit integer, it comes with a loss in precision. This loss is most likely irrelevant for small values. However, adding 1.0 to a very large floating point number may result in no noticeable difference. Values with an infinite fraction will be rounded at some point. For example, 1/3 is not 0.̅3 (an infinitely repeating fraction) but 0.33333334.
 
 ### More Floating Point Types
-There're more floating point types besides those with single and double precision. In graphic processing and neural networks, 8-bit (mini-float) and 16-bit (half precision) floating point types are used. Banking software often relies on 86-bit or even 128-bit floating point types where precision is crucial.
+There're more floating point types besides those with single and double precision. In graphic processing and neural networks, 8-bit (mini-float) and 16-bit (half precision) floating point types are commonly used. Banking software often relies on 86-bit or even 128-bit floating point types where precision is crucial.
 
 <a name="boolean"></a>
 ## Boolean
 A Boolean value is a value that only knows two different states: false and true. These are used to check if certain conditions or requirements are fulfilled to control the program flow accordingly. Even though only one bit of a Boolean value is used, it occupies an entire byte (8 bits) in memory because a byte is the smallest addressable unit. In a memory viewer or memory dump file Boolean values always appear as bytes of either 0x00 or 0x01. However, not every value being 0x00 or 0x01 is a Boolean since these values are common for integers as well!
+
+<a name="pointers"></a>
+## Pointers
+Pointers are special integers which value is a memory address. These addresses can redirect to values, memory region or functions. The length of a pointer is determined by the system architecture. This means on a 64-bit system a pointer is 64 bits in length. This comes in handy if the location of a value in memory changes. So a pointer with a constant position always redirects to a value that changes its location. 
+
+![image](https://github.com/user-attachments/assets/571963c0-5d47-4e0e-9cf5-2687f86b09d3)
+
+In some cases pointers even point to other pointers. In game hacking it is easy to tell if the found value also needs a pointer to be found. Simply check if the value is still what you expect after loading another scene or even restarting the game. If the value is still as expected, no pointer needs to be found. If the value is something totally unexpected and changing it does not affect anything, a pointer scan will be required.
+
+
 
