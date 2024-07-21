@@ -5,13 +5,14 @@ A data type describes how a certain object is interpreted and what kind of value
   - [Floating Point](#floatingpoint)
   - [Boolean](#boolean)
   - [Pointers](#pointers)
-  - [Primitive Arrays]()
-    - [Floating Point Arrays]()
-    - [DIP Switches]()
-- [Complex Types]()
-  - [Strings]()
-  - [Playable Characters]()
-  - [Colors]()
+  - [Primitive Arrays](primitivearrays)
+    - [Floating Point Arrays](floatingpointarrays)
+    - [DIP Switches](dipswitches)
+- [Complex Types](complextypes)
+  - [Strings](strings)
+  - [Playable Characters](playablecharacter)
+  - [Colors](colors)
+  - [Arrays of Complex Data Types](#arraysofcomplexdatatypes)
 
 <a name="primitivetypes"></a>
 ## Primitive Types
@@ -121,5 +122,46 @@ Pointers are special integers which value is a memory address. These addresses c
 
 In some cases pointers even point to other pointers. In game hacking it is easy to tell if the found value also needs a pointer to be found. Simply check if the value is still what you expect after loading another scene or even restarting the game. If the value is still as expected, no pointer needs to be found. If the value is something totally unexpected and changing it does not affect anything, a pointer scan will be required.
 
+<a name="primitivearrays"></a>
+## Primitive Arrays
+An array expresses a sequence of values of the same type that in most cases correlate to each other. They can be used as lists (sorted or unsorted), vectors, color values and even tables or matrices in case of multidimensional arrays (an array of arrays). The below list gives a few examples:
+| Element Type | Item Count | Item Width in Bytes | Usage |
+| ------------ | ------------ | ------------ | ------------ | 
+| int8, uint8 | any | 1 | Look-up-tables, strings, list of IDs, inventory lists, RGB, RGBA |
+| int16, uint16 | any | 2 | Look-up-tables, strings, list of IDs, inventory lists |
+| int32, uint32 | any | 4 | Look-up-tables, inventory lists |
+| float | 3 | 4 | position, scale, rotation, RGBF |
+| float | any | 4 | trigonometric value lists |
+| float | 4 | 4 | RGBAF |
+| double | 3 | 8 | position, scale, rotation |
+| bool | any | 1 | DIP Switches |
+
+<a name="floatingpointarrays"></a>
+### Floating Point Arrays
+Floating Point arrays are mostly used to describe geometry data as shown in the table above. Other use cases are lists of trigonometrical values that express a basic sine curve for instance. These are used to calculate animations and such. Color values that require smooth transition are also expressed as floats.
+
+<a name="dipswitches"></a>
+### DIP Switches
+Dual in-line package (DIP) Switches (sometimes referred to a mouse piano) is a list of boolean values. These are typically 32-bit values where each bit represents a certain state being set or not. Games use these to set certain states or flags of playable characters, NPCs, debug features, unlockable features and many more.
+
+<a name="complextypes"></a>
+## Complex Types
+
+<a name="strings"></a>
+### Strings
+Strings are sequences of bytes mostly used to represent text. In order to represent texts of different character sets several types of character encodings have been developed. The most basic character encoding is known as ASCII. It covers all letters of the English alphabet, non-printable control character, numbers, and symbols. They make 128 characters in total. The most significant bit is unused so it can be used to implement different kinds of encodings that use ASCII as a subset of characters. One of these advanced character sets is known as Latin1 which also supports umlauts and more. To support a wider range of characters multi-byte character encodings have been created. Shift-Jis for instance use single bytes for ASCII characters and 2 byte for Kanji and Kana. UTF-16 is a pure double-byte character encoding which encodes ASCII as double-byte characters as well and supports about 65,535 characters. Today UTF-8 is mostly used since it uses a variable character length and optimizes the amount of data used. ASCII characters still occupy 1 Byte, but other characters like Kanji or emoji use 2 or even more bytes (the family emoji of 2 women, a girl and a boy with medium skin tone (👩🏽‍👩🏽‍👧🏽‍👦🏽) even is 38 bytes long!). In game hacking many character encodings may be relevant if you want to alter text or set breakpoints on it for debugging. Some games like those of the Pokémon series even have their own character encodings that don't obey any encoding standardization. 
+
+Below is a list of some character encodings:
+| Encoding | Character Length in Bytes | Codepoints |
+| -------- | -------- | -------- |
+| ASCII | 1 | 128 |
+| UTF-8 | 1 - any | 1,114,112 |
+| UTF-16 | 2 - any | 1,112,064 |
+| UTF-32 | 4 | 1,114,112(?) |
+| ISO-5688-1 - 16 | 1 | 256 |
+| Shift-Jis | 1 or 2 | 5,801 to 6,879 depending on the code page |
 
 
+### Playable Characters
+### Colors
+### Arrays of Complex Data Types
