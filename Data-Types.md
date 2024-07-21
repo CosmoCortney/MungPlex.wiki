@@ -51,6 +51,7 @@ Here's a list of some floating point values in their hex representation that may
 
 | Value | Single Precision | Double Precision |
 | ----- | ----- | ----- |
+| -Inf | 0xFF800000 | 0xFFF0000000000000 |
 | -16.0 | 0xC1800000 | 0xC030000000000000 |
 | -8.0 | 0xC1000000 | 0xC020000000000000 |
 | -5.0 | 0xC0A00000 | 0xC014000000000000 |
@@ -98,7 +99,9 @@ Here's a list of some floating point values in their hex representation that may
 | 2048.0 | 0x45000000 | 0x40A0000000000000 |
 | 4096.0 | 0x45800000 | 0x40B0000000000000 |
 | 8192.0 | 0x46000000 | 0x40C0000000000000 |
+| Inf | 0x7F800000 | 0x7FF0000000000000 |
 
+Anything above the Inf and -Inf range is NaN (Not a Number).
 
 ### Loss of Precision
 Since a 32-bit floating point value can represent larger numbers than a 32-bit integer, it comes with a loss in precision. This loss is most likely irrelevant for small values. However, adding 1.0 to a very large floating point number may result in no noticeable difference. Values with an infinite fraction will be rounded at some point. For example, 1/3 is not 0.̅3 (an infinitely repeating fraction) but 0.33333334.
