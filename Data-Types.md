@@ -10,7 +10,7 @@ A data type describes how a certain object is interpreted and what kind of value
     - [DIP Switches](dipswitches)
 - [Complex Types](complextypes)
   - [Strings](strings)
-  - [Playable Characters](playablecharacter)
+  - [(Playable) Characters](playablecharacter)
   - [Colors](colors)
   - [Arrays of Complex Data Types](#arraysofcomplexdatatypes)
 
@@ -161,7 +161,37 @@ Below is a list of some character encodings:
 | ISO-5688-1 - 16 | 1 | 256 |
 | Shift-Jis | 1 or 2 | 5,801 to 6,879 depending on the code page |
 
+<a name="playablecharacters"></a>
+### (Playable) Characters
+Sometimes it's very useful to know where to find a player's/character's data since they have a lot of interesting stuff to mess with. Sadly there is not THE one method to find these. You can usually find the location of some character's energy, HP, velocity value or something and make out where all the related information begins. Here's an example what such data can look like show through a memory viewer using F-Zero GX and MungPlex.
 
-### Playable Characters
+![image](https://github.com/user-attachments/assets/811ea80b-a7dc-4ecf-b556-978930fc2bad)
+
+| Address | Type | Size in bytes | Description |
+| ------- | ------- | ------- | ------- |
+| 0x80C321A0 | int32 | 4 | Vehicle state DIP switch |
+| 0x80C321A4 | int32 | 4 | Vehicle ID |
+| 0x80C321DC | string | 64 | Vehicle Name |
+| 0x80C3221C | float32 | 4 | Vehicle position X |
+| 0x80C32220 | float32 | 4 | Vehicle position Y |
+| 0x80C32224 | float32 | 4 | Vehicle position Z |
+| 0x80C32228 | float32 | 4 | Vehicle position X previous frame |
+| 0x80C3222C | float32 | 4 | Vehicle position Y previous frame |
+| 0x80C32230 | float32 | 4 | Vehicle position Z previous frame |
+
+<a name="colors"></a>
 ### Colors
+Colors come in many different format. They can be used to color polygons directly, pixels of textures or as an effect parameter to alter the appearance of an object. A color value consists of 3 or 4 color values. One for red, green and blue. Colors that feature transparency have an additional alpha channel. These color values are either integers or floats. Some size-optimized color types have 2 bytes for 3 or even 4 channels. Each channel has a range from 0 to it's maximum value. The higher a color value, the more significant its effect. This is used to mix different colors from the 3 base color channels. The alpha channel alters its transparency. If 0 it's opaque, at it's maximum value it's see-through. Floating point-based channels usually don't exceed their maximum value of 1.0. If they do the effect can be unexpected like glitching colors or glowing.
+
+| Color Type | Underlying Type | Has Alpha | Color Channel Range | Usage |
+| ---------- | --------------- | --------- | ----- | ----- |
+| RGB | int8 | No | 0 - 255 | Texture pixels, polygons, effects |
+| RGBA | int8 | Yes | 0 - 255 | Texture pixels, polygon, effects |
+| RGBF | float32 | No | 0.0 - 1.0 | HDR, effects, smooth color transitions |
+| RGBAF | float32 | Yes | 0.0 - 1.0 | HDR, effects, smooth color transitions |
+| RGB565 | byte fraction | No | 0 - 31 (R), 0 - 63 (G), 0 - 31 (B) | Texture pixel in some Nintendo games |
+| RGB5A3 | byte fraction | Optional | Without alpha: 0 - 31, with alpha: 0 - 7 (A), 0 - 15 (all others) | Texture pixel in some Nintendo games |
+
+<a name="arraysofcomplexdatatypes"></a>
 ### Arrays of Complex Data Types
+Complex data types are often used multiple times. In F-Zero GX an array of the above vehicle class is used with up to 30 vehicles. Scene data of levels also use huge arrays of actors appearing all around a level.
