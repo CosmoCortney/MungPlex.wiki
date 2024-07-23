@@ -10,7 +10,7 @@ A data type describes how a certain object is interpreted and what kind of value
     - [DIP Switches](#dipswitches)
 - [Complex Types](#complextypes)
   - [Strings](#strings)
-  - [(Playable) Characters](#playablecharacter)
+  - [(Playable) Characters](#playablecharacters)
   - [Colors](#colors)
   - [Arrays of Complex Data Types](#arraysofcomplexdatatypes)
 
