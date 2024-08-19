@@ -22,4 +22,5 @@ Here you can find all relevant information to learn about game hacking and MungP
     - Processes
     - Memory Types
   - Generic Game Hacking
+    - [Search Options)[https://github.com/CosmoCortney/MungPlex/wiki/Search-Options)
   - Hacking Specific Systems with MungPlex
