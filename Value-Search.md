@@ -29,7 +29,7 @@ Sometimes the value won't update until it updates by the game's logic. Keep this
 
 ### Example 1: 999 Rings (Sonic Adventure 2: Battle)
 1. Estimate the value's range: The rings value is never negative and can theoretically go up to 999. So it is most likely an unsigned 16-bit integer. Select a *primitive* value type of *Int 16* and leave the *signed* checkbox unchecked.
-![image](https://github.com/user-attachments/assets/93f95760-2dc7-417a-a518-9d4df722bfc1)
+![imgkj](images/value_search/sa2b_1.png)
 
 2. Check the current amount of rings. Set the *Comparison Type* to *Known Value* and enter the amount of rings (which is 5) into the *Value* textbox.
 
