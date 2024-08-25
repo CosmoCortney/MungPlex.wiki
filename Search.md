@@ -1,0 +1,1 @@
+The [Search Options](https://github.com/CosmoCortney/MungPlex/wiki/Search-Options) page also covers everything needed to understand the Search window.
