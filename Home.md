@@ -21,6 +21,7 @@ Here you can find all relevant information to learn about game hacking and MungP
     - [Bitwise Operations](https://github.com/CosmoCortney/MungPlex/wiki/Bitwise-Operations)
     - Processes
     - Memory Types
-  - Generic Game Hacking
+  - Generic Code Hacking
     - [Search Options](https://github.com/CosmoCortney/MungPlex/wiki/Search-Options)
+    - [Value Search](/generic_code_hacking/Value-Seach.md)
   - Hacking Specific Systems with MungPlex
