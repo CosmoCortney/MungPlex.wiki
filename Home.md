@@ -6,7 +6,7 @@ Here you can find all relevant information to learn about game hacking and MungP
   - Windows
     - Connection
     - Logging
-    - Search
+    - [Search](https://github.com/CosmoCortney/MungPlex/wiki/Search%E2%80%90Window)
     - Cheats
     - Pointer Search
     - Watch & Control
