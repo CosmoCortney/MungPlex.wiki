@@ -23,5 +23,5 @@ Here you can find all relevant information to learn about game hacking and MungP
     - Memory Types
   - Generic Code Hacking
     - [Search Options](https://github.com/CosmoCortney/MungPlex/wiki/Search-Options)
-    - [Value Search](https://github.com/CosmoCortney/MungPlex/wiki/generic_code_hacking/Value-Seach.md)
+    - [Value Search](https://github.com/CosmoCortney/MungPlex/wiki/generic_code_hacking/Value-Seach)
   - Hacking Specific Systems with MungPlex
