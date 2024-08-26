@@ -35,33 +35,40 @@ Sometimes the some values won't update until it is updated by the gams. For inst
 <details>
 <summary><kbd>Click to reveal</kbd></summary>
 
-1. Estimate the value's range: The amount of rings is never negative and can theoretically go up to 999. So it is most likely an unsigned 16-bit integer. Select a *primitive* value type of *Int 16* and leave the *signed* checkbox unchecked.
+<ol>
+<li> Estimate the value's range: The amount of rings is never negative and can theoretically go up to 999. So it is most likely an unsigned 16-bit integer. Select a <i>primitive</i> value type of <i>Int 16</i> and leave the <i>signed</i> checkbox unchecked.
 <br>
-![Value Select](images/value_search/sa2b_1.png)
-
-2. Check the current amount of rings. Set the *Comparison Type* to *Known Value* and enter the amount of rings (which is 5) into the *Value* textbox.
+<img alt="Value Select" src="https://github.com/user-attachments/assets/932c372b-9196-41d3-9d34-45903b84bba9">
+</li>
+Check the current amount of rings. Set the <i>Comparison Type</i> to <i>Known Value</i> and enter the amount of rings (which is 5) into the <i>Value</i> textbox.
 <br>
-![Check current amount of rings](images/value_search/sa2b_2_1.png) ![Enter current amount of rings](images/value_search/sa2b_2_2.png)
-
-3. Click <kbd>Search</kbd> and let the first scan process. As you can see we are left with way too many possible results to test.
+<img alt="Check current amount of rings" src="https://github.com/user-attachments/assets/e5ccfcc2-802e-4083-99b5-88b27253e6c9"> 
+<img alt="Enter current amount of rings" src="https://github.com/user-attachments/assets/754040f9-f5b4-4be9-b9eb-656a2abf5e17">
+</li>
+<li>
+Click <kbd>Search</kbd> and let the first scan process. As you can see we are left with way too many possible results to test.
 <br>
-![Too many possible results](images/value_search/sa2b_3.png)
-
-4. Make the value in-game change again and do another scan but with the new value (which is 8 in the given example).
+<img alt="Too many possible results" src="https://github.com/user-attachments/assets/cda09fd3-1945-4b8c-aa3f-83b7f7ed226f">
+</li>
+<li>
+Make the value in-game change again and do another scan but with the new value (which is 8 in the given example).
 <br>
-![Ingame value updated](images/value_search/sa2b_4_1.png)
-![Values transferred to value search](images/value_search/sa2b_4_2.png)
-
-
-5. Now we are left with only 7 possible results. This amount of values is low enough to start testing. 
-
-6. Click the the first result so its address and value are moved to the *Value Poke* section. Change the value to something different than the currently displayed value and click <kbd>Poke</kbd>. If nothing happens, try the next one until it updates.
+<img alt="Ingame value updated" src="https://github.com/user-attachments/assets/2475dbbd-f0ed-4ae8-9286-69ebed1afedd">
+<img alt="Values transferred to value search" src="https://github.com/user-attachments/assets/5288134a-215e-47bd-80c8-a6b0e37b2fbd">
+</li>
+<li>
+Now we are left with only 7 possible results. This amount of values is low enough to start testing. 
+</li>
+<li>
+Click the the first result so its address and value are moved to the <i>Value Poke</i> section. Change the value to something different than the currently displayed value and click <kbd>Poke</kbd>. If nothing happens, try the next one until it updates.
 <br>
-![Testing values](images/value_search/sa2b_6_1.png)
+<img alt="Testing values" src="https://github.com/user-attachments/assets/86e2dca1-d0c1-4aa4-bcdb-411e657a5da8">
 <br>
-![Testing values again](images/value_search/sa2b_6_2.png)
+<img alt="Testing values again" src="https://github.com/user-attachments/assets/2c927420-366c-4483-ab09-3f4d0d1bc03a">
 <br>
-![Tested value modified in-game value](images/value_search/sa2b_6_3.png)
+<img alt="Tested value modified in-game value" src="https://github.com/user-attachments/assets/47ff5ced-22aa-4974-9c2e-5695de9c6ef6">
+</li>
+</ol>
 </details>
 
 
