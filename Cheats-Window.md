@@ -21,101 +21,135 @@ In the following you will learn about all additional features required to create
 <a id="read_functions"></a>
 ### Read Functions
 The following functions can be used to read data from memory:
+<details>
+<summary><kbd>Show</kbd></summary>
+<ul>
+    <li><code>bool ReadBool(uint64 address)</code>: returns the boolean value located at <code>address</code> of the game's memory</li>
+    <li><code>int8 ReadInt8(uint64 address)</code>: returns the signed 8-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>int16 ReadInt16(uint64 address)</code>: returns the signed 16-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>int32 ReadInt32(uint64 address)</code>: returns the signed 32-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>int64 ReadInt64(uint64 address)</code>: returns the signed 64-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>uint8 ReadUInt8(uint64 address)</code>: returns the unsigned 8-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>uint16 ReadUInt16(uint64 address)</code>: returns the unsigned 16-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>uint32 ReadUInt32(uint64 address)</code>: returns the unsigned 32-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>uint64 ReadUInt64(uint64 address)</code>: returns the unsigned 64-bit value located at <code>address</code> of the game's memory</li>
+    <li><code>float ReadFloat(uint64 address)</code>: returns the float value located at <code>address</code> of the game's memory</li>
+    <li><code>double ReadDouble(uint64 address)</code>: returns the double value located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayInt8(uint64 address, uint32 count)</code>: returns the signed 8-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayUInt8(uint64 address, uint32 count)</code>: returns the unsigned 8-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayInt16(uint64 address, uint32 count)</code>: returns the signed 16-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayUInt16(uint64 address, uint32 count)</code>: returns the unsigned 16-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayInt32(uint64 address, uint32 count)</code>: returns the signed 32-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayUInt32(uint64 address, uint32 count)</code>: returns the unsigned 32-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayInt64(uint64 address, uint32 count)</code>: returns the signed 64-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayUInt64(uint64 address, uint32 count)</code>: returns the unsigned 64-bit array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayFloat(uint64 address, uint32 count)</code>: returns the float array of <<code>count</code> elements located at <code>address</code> of the game's memory</li>
+    <li><code>table ReadArrayDouble(uint64 address, uint32 count)</code>: returns the double array of <code>count</code> elements located at <code>address</code> of the game's memory</li>
+</ul>
 
-- `bool ReadBool(uint64 address)`: returns the boolean value located at `address` of the game's memory
-- `int8 ReadInt8(uint64 address)`: returns the signed 8-bit value located at `address` of the game's memory
-- `int16 ReadInt16(uint64 address)`: returns the signed 16-bit value located at `address` of the game's memory
-- `int32 ReadInt32(uint64 address)`: returns the signed 32-bit value located at `address` of the game's memory
-- `int64 ReadInt64(uint64 address)`: returns the signed 64-bit value located at `address` of the game's memory
-- `uint8 ReadUInt8(uint64 address)`: returns the unsigned 8-bit value located at `address` of the game's memory
-- `uint16 ReadUInt16(uint64 address)`: returns the unsigned 16-bit value located at `address` of the game's memory
-- `uint32 ReadUInt32(uint64 address)`: returns the unsigned 32-bit value located at `address` of the game's memory
-- `uint64 ReadUInt64(uint64 address)`: returns the unsigned 64-bit value located at `address` of the game's memory
-- `float ReadFloat(uint64 address)`: returns the float value located at `address` of the game's memory
-- `double ReadDouble(uint64 address)`: returns the double value located at `address` of the game's memory
-- `table ReadArrayInt8(const uint64_t address, uint32_t size)`: returns the signed 8-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayUInt8(const uint64_t address, uint32_t size)`: returns the unsigned 8-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayInt16(const uint64_t address, uint32_t size)`: returns the signed 16-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayUInt16(const uint64_t address, uint32_t size)`: returns the unsigned 16-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayInt32(const uint64_t address, uint32_t size)`: returns the signed 32-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayUInt32(const uint64_t address, uint32_t size)`: returns the unsigned 32-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayInt64(const uint64_t address, uint32_t size)`: returns the signed 64-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayUInt64(uint64_t address, uint32_t size)`: returns the unsigned 64-bit array of `size` located at `address` of the game's memory
-- `table ReadArrayFloat(uint64_t address, uint32_t size)`: returns the float array of `size` located at `address` of the game's memory
-- `table ReadArrayDouble(uint64_t address, uint32_t size)`: returns the double array of `size` located at `address` of the game's memory
+</details>
 
 <a id="write_functions"></a>
 ### Write Functions
 The following functions can be used to write data to game memory:
+<details>
+<summary><kbd>Show</kbd></summary>
+<ul>
+    <li><code>WriteBool(uint64 address, bool value)</code>: writes the boolean <code>value</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteInt8(uint64 address, int8 value)</code>: writes the int8 <code>value</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteInt16(uint64 address, int16 value)</code>: writes the int16 <code>value</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteInt32(uint64 address, int32 value)</code>: writes the int32 <code>value</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteInt64(uint64 address, int64 value)</code>: writes the int64 <code>value</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteFloat(uint64 address, float value)</code>: writes the float <code>value</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteDouble(uint64 address, double value)</code>: writes the double <code>value</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteArrayInt8(uint64 address, table array)</code>: writes the int8 <code>array</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteArrayInt16(uint64 address, table array)</code>: writes the int16 <code>array</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteArrayInt32(uint64 address, table array)</code>: writes the int32 <code>array</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteArrayInt64(uint64 address, table array)</code>: writes the int64 <code>array</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteArrayFloat(uint64 address, table array)</code>: writes the float <code>array</code> to <code>address</code> of the game's memory</li>
+    <li><code>WriteArrayDouble(uint64 address, table array)</code>: writes the double <code>array</code> to <code>address</code> of the game's memory</li>
+</ul>
 
-- `WriteBool(uint64 address, bool value)`: writes the boolean `value` to `address` of the game's memory
-- `WriteInt8(uint64 address, int8 value)`: writes the int8 `value` to `address` of the game's memory
-- `WriteInt16(uint64 address, int16 value)`: writes the int16 `value` to `address` of the game's memory
-- `WriteInt32(uint64 address, int32 value)`: writes the int32 `value` to `address` of the game's memory
-- `WriteInt64(uint64 address, int64 value)`: writes the int64 `value` to `address` of the game's memory
-- `WriteFloat(uint64 address, float value)`: writes the float `value` to `address` of the game's memory
-- `WriteDouble(uint64 address, double value)`: writes the double `value` to `address` of the game's memory
-- `WriteArrayInt8(uint64_t address, table array)`: writes the int8 `array` to `address` of the game's memory
-- `WriteArrayInt16(uint64_t address, table array)`: writes the int16 `array` to `address` of the game's memory
-- `WriteArrayInt32(uint64_t address, table array)`: writes the int23 `array` to `address` of the game's memory
-- `WriteArrayInt64(uint64_t address, table array)`: writes the int64 `array` to `address` of the game's memory
-- `WriteArrayFloat(uint64_t address, table array)`: writes the float `array` to `address` of the game's memory
-- `WriteArrayDouble(uint64_t address, table array)`: writes the double `array` to `address` of the game's memory
+</details>
 
 <a id="ram_fill_and_slide"></a>
 ### RAM Fill and Slide
 These functions consecutively write values and increment/decrement those alongside the address as many times as defined by `count`. Note that an address increment does not consider the value size. For instance, to consecutively write int32 values the minimum desired address increment would be 4 or -4. Increment values are signed(!). The first write does not apply any increment. If you don't want a value increment just pass a valueIncrement of 0.
+<details>
+<summary><kbd>Show</kbd></summary>
+<ul>
+    <li><code>FillAndSlideInt8(uint64 address, int64 addressIncrement, int8 value, int8 valueIncrement, uint8 count)</code>: consecutively writes <code>value</code> + <code>valueIncrement</code> to <code>address</code> + <code>addressIncrement</code> <code>count</code> times</li>
+    <li><code>FillAndSlideInt16(uint64 address, int64 addressIncrement, int16 value, int16 valueIncrement, uint16 count)</code>: consecutively writes <code>value</code> + <code>valueIncrement</code> to <code>address</code> + <code>addressIncrement</code> <code>count</code> times</li>
+    <li><code>FillAndSlideInt32(uint64 address, int64 addressIncrement, int32 value, int32 valueIncrement, uint32 count)</code>: consecutively writes <code>value</code> + <code>valueIncrement</code> to <code>address</code> + <code>addressIncrement</code> <code>count</code> times</li>
+    <li><code>FillAndSlideInt64(uint64 address, int64 addressIncrement, int64 value, int64 valueIncrement, uint32 count)</code>: consecutively writes <code>value</code> + <code>valueIncrement</code> to <code>address</code> + <code>addressIncrement</code> <code>count</code> times</li>
+    <li><code>FillAndSlideFloat(uint64 address, int64 addressIncrement, float value, float valueIncrement, uint32 count)</code>: consecutively writes <code>value</code> + <code>valueIncrement</code> to <code>address</code> + <code>addressIncrement</code> <code>count</code> times</li>
+    <li><code>FillAndSlideDouble(uint64 address, int64 addressIncrement, double value, double valueIncrement, uint32 count)</code>: consecutively writes <code>value</code> + <code>valueIncrement</code> to <code>address</code> + <code>addressIncrement</code> <code>count</code> times</li>
+</ul>
 
-- `FillAndSlideInt8(uint64_t address, int64_t addressIncrement, int8_t value, int8_t valueIncrement, uint8_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
-- `FillAndSlideInt16(uint64_t address, int64_t addressIncrement, int16_t value, int16_t valueIncrement, uint16_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
-- `FillAndSlideInt32(uint64_t address, int64_t addressIncrement, int32_t value, int32_t valueIncrement, uint32_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
-- `FillAndSlideInt64(uint64_t address, int64_t addressIncrement, int64_t value, int64_t valueIncrement, uint32_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
-- `FillAndSlideFloat(uint64_t address, int64_t addressIncrement, float value, float valueIncrement, uint32_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
-- `FillAndSlideDouble(uint64_t address, int64_t addressIncrement, double value, double valueIncrement, uint32_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
+
+</details>
 
 <a id="log_functions"></a>
 ### Log Functions
-- `LogText(const char* text)`: Logs the given `text` to the log frame
-- `LogUInt8(const uint8_t value, bool hex)`: Logs the given uint8 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogUInt16(uint16_t value, bool hex)`: Logs the given uint16 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogUInt32(uint32_t value, bool hex)`: Logs the given uint32 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogUInt64(uint64_t value, bool hex)`: Logs the given uint64 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogInt8(int8_t value, bool hex)`: Logs the given int8 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogInt16(int16_t value, bool hex)`: Logs the given int16 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogInt32(const int32_t value, bool hex)`: Logs the given int32 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogInt64(int64_t value, bool hex)`: Logs the given int64 `value` to the log frame. if `hex` is *true* printed value will be hex
-- `LogFloat(float value)`: Logs the given float `value` to the log frame
-- `LogDouble(double value)`: Logs the given double `value` to the log frame
-- `LogBool(bool value)`: Logs the given bool `value` to the log frame
+<details>
+<summary><kbd>Show</kbd></summary>
+<ul>
+    <li><code>LogText(char* text)</code>: Logs the given <code>text</code> to the log frame</li>
+    <li><code>LogUInt8(uint8 value, bool hex)</code>: Logs the given uint8 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogUInt16(uint16 value, bool hex)</code>: Logs the given uint16 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogUInt32(uint32 value, bool hex)</code>: Logs the given uint32 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogUInt64(uint64 value, bool hex)</code>: Logs the given uint64 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogInt8(int8 value, bool hex)</code>: Logs the given int8 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogInt16(int16 value, bool hex)</code>: Logs the given int16 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogInt32(int32 value, bool hex)</code>: Logs the given int32 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogInt64(int64 value, bool hex)</code>: Logs the given int64 <code>value</code> to the log frame. If <code>hex</code> is <em>true</em>, the printed value will be in hex</li>
+    <li><code>LogFloat(float value)</code>: Logs the given float <code>value</code> to the log frame</li>
+    <li><code>LogDouble(double value)</code>: Logs the given double <code>value</code> to the log frame</li>
+    <li><code>LogBool(bool value)</code>: Logs the given bool <code>value</code> to the log frame</li>
+</ul>
+
+
+</details>
 
 <a id="misc_functions"></a>
 ### Misc. Functions
-- bool `IsInRange(uint64_t value, uint64_t start, uint64_t end)`: Checks if value is >= start and < end. This can be used to verify pointers are within a valid range to prevent possible crashes during loading times
-<!-- uint64_t `GetModuleAddress(char* moduleName)`: returns the address of a processe's module (e.g. GetModuleAddress("mono.dll")) -->
-- `copyMemory(uint64_t source, uint64_t destination, uint32_t size)`: copies the `size` bytes of memory located at `source` ot `destination` 
+<details>
+<summary><kbd>Show</kbd></summary>
+<ul>
+<li><code>bool IsInRange(uint64 value, uint64 start, uint64 end)</code>: Checks if <code>value</code> is >= <code>start</code> and < <code>end</code>. This can be used to verify pointers are within a valid range to prevent possible game crashes during loading times</li>
+<!--li><code>uint64 `GetModuleAddress(char* moduleName)</code>: returns the address of a process' module (e.g. GetModuleAddress("mono.dll")) </li-->
+<li><code>copyMemory(uint64 source, uint64 destination, uint32 count)</code>: copies the <code>count</code> bytes of memory located at <code>source</code> to <code>destination</code></li>
+</ul>
+</details>
 
 <a id="registers"></a>
 ### Registers
+<details>
+<summary><kbd>Show</kbd></summary>
 These variables can be used to store and keep values across execution cycles and different cheats.
-- `INTREG00` - `INTREG31`: Integer registers
-- `NUMREG00` - `NUMREG31`: Float registers
-- `BOOLREG00` - `BOOLREG31`: Boolean registers
+<ul>
+<li><code>INTREG00 - INTREG31</code>: Integer registers</li>
+<li><code>NUMREG00 - NUMREG31</code>: Float registers</li>
+<li><code>BOOLREG00 - BOOLREG31</code>: Boolean registers</li>
+<ul>
+</details>
 
 <a id="get_module_addresses"></a>
 ### Get Module Addresses
-Module addresses can be returned by calling the `Modules` field and the target module name in brackets. (Modules["mono.dll"])
+Module addresses can be returned by calling the `Modules` field and the target module name in brackets.<br>
+Example: <code>Addr = Modules["mono.dll"]</code>
 
 <a id="cheat_list"></a>
 ## Cheat List
 A list of all saved cheats. Check each one you want to be active.
-
-<img src="MungPlex\resources\img\manual\MungPlex_cheats_01.png" height="64">
+<br>
+<img height="64" alt="MungPlex_cheats_01" src="https://github.com/user-attachments/assets/03d86fd2-c391-4569-a27c-a38be1a964ab">
 
 <a id="cheat_information"></a>
 ## Cheat Information
 This can be used to edit an existing cheat or add a new one.
-
-<img src="MungPlex\resources\img\manual\MungPlex_cheats_02.png" height="666">
+<br>
+<img height="666" alt="MungPlex_cheats_02" src="https://github.com/user-attachments/assets/cfeb484a-d474-45f6-8ff9-2edbe23a9a32">
 
 - `Title`: The Cheat's title
 - `Hacker(s)`: Who has made the cheat
@@ -128,8 +162,8 @@ This can be used to edit an existing cheat or add a new one.
 <a id="cheat_convert"></a>
 ## Old-School Cheat to Lua Cheat Conversion
 This allows you to convert decrypted cheat codes to Lua. Note that some codes may not work because addresses may be shifted on emulators.
-
-<img src="MungPlex\resources\img\manual\MungPlex_cheats_04.png" width="666">
+<br>
+<img width="666" alt="MungPlex_cheats_04" src="https://github.com/user-attachments/assets/34f53cfa-9546-4394-9980-2278b4dd0113">
 
 - `Cheat Format`: Select the input cheat format
 - `Cheat to be converted`: The decrypted cheat code you wish to be converted
@@ -138,8 +172,8 @@ This allows you to convert decrypted cheat codes to Lua. Note that some codes ma
 <a id="cheat_control"></a>
 ## Cheat Control
 Gives you further control of the cheat(s).
-
-<img src="MungPlex\resources\img\manual\MungPlex_cheats_03.png" height="86">
+<br>
+<img height="86" alt="MungPlex_cheats_03" src="https://github.com/user-attachments/assets/e987525e-e9ef-4563-8ff5-ffaedca81bc0">
 
 - `Cheat List/Text Cheat`: Whether to execute all selected cheats or the cheat in the right text field (*Lua Cheat*)
 - `Interval`: How many times a secon the cheat(s) should be executed. If the game visibly overwrites your values you may move the slider to the right.
