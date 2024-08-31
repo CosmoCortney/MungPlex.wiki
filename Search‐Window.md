@@ -1,1 +1,2 @@
-The [Search Options](https://github.com/CosmoCortney/MungPlex/wiki/Search-Options) page also covers everything needed to understand the Search window.
+This window provides everything needed to scan a game's memory for values of several types under any desired condition.<br>
+The [Search Options](https://github.com/CosmoCortney/MungPlex/wiki/Search-Options) page explains everything about basic memory searches along with details about the Search Window itself.
