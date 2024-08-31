@@ -1,10 +1,25 @@
 This frame allows you to execute cheats of your search results as lua scripts. If you are unfamiliar with the lua programming language you can check out the [official lua reference manual](https://www.lua.org/manual/5.4/). Not deep understand of Lua is required to create simple cheats.
 
+- [MungPlex Custom Lua Functions and Variables](#mungplex_lua)
+  - [Read Functions](#read_functions)
+  - [Write Functions](#write_functions)
+  - [RAM Fill and Slide](#ram_fill_and_slide)
+  - [Log Functions](#log_functions)
+  - [Misc. Functions](#misc_functions)
+  - [Registers](#registers)
+  - [Get Module Addresses](#get_module_addresses)
+- [Cheat List](#cheat_list)
+- [Cheat Information](#cheat_information)
+- [Old-School Cheat to Lua Cheat Conversion](#cheat_convert)
+- [Cheat Control](#cheat_control)
+
+<a id="mungplex_lua"></a>
 ### MungPlex Custom Lua Functions and Variables
 In order to interact with games it is necessary to have custom functionalities.
-In the following you will learn about all additional features required to create MungPlex cheat codes.
+In the following you will learn about all additional features required to create cheat codes written in Lua with extensions for MungPlex.
 
-#### Read Functions
+<a id="read_functions"></a>
+### Read Functions
 The following functions can be used to read data from memory:
 
 - `bool ReadBool(uint64 address)`: returns the boolean value located at `address` of the game's memory
@@ -29,7 +44,8 @@ The following functions can be used to read data from memory:
 - `table ReadArrayFloat(uint64_t address, uint32_t size)`: returns the float array of `size` located at `address` of the game's memory
 - `table ReadArrayDouble(uint64_t address, uint32_t size)`: returns the double array of `size` located at `address` of the game's memory
 
-#### Write Functions
+<a id="write_functions"></a>
+### Write Functions
 The following functions can be used to write data to game memory:
 
 - `WriteBool(uint64 address, bool value)`: writes the boolean `value` to `address` of the game's memory
@@ -46,7 +62,8 @@ The following functions can be used to write data to game memory:
 - `WriteArrayFloat(uint64_t address, table array)`: writes the float `array` to `address` of the game's memory
 - `WriteArrayDouble(uint64_t address, table array)`: writes the double `array` to `address` of the game's memory
 
-#### RAM Fill and Slide
+<a id="ram_fill_and_slide"></a>
+### RAM Fill and Slide
 These functions consecutively write values and increment/decrement those alongside the address as many times as defined by `count`. Note that an address increment does not consider the value size. For instance, to consecutively write int32 values the minimum desired address increment would be 4 or -4. Increment values are signed(!). The first write does not apply any increment. If you don't want a value increment just pass a valueIncrement of 0.
 
 - `FillAndSlideInt8(uint64_t address, int64_t addressIncrement, int8_t value, int8_t valueIncrement, uint8_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
@@ -56,7 +73,8 @@ These functions consecutively write values and increment/decrement those alongsi
 - `FillAndSlideFloat(uint64_t address, int64_t addressIncrement, float value, float valueIncrement, uint32_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
 - `FillAndSlideDouble(uint64_t address, int64_t addressIncrement, double value, double valueIncrement, uint32_t count)`: consecutively writes `value` + `valueIncrement` to `address` + `addressIncrement` `count` times 
 
-#### Log Functions
+<a id="log_functions"></a>
+### Log Functions
 - `LogText(const char* text)`: Logs the given `text` to the log frame
 - `LogUInt8(const uint8_t value, bool hex)`: Logs the given uint8 `value` to the log frame. if `hex` is *true* printed value will be hex
 - `LogUInt16(uint16_t value, bool hex)`: Logs the given uint16 `value` to the log frame. if `hex` is *true* printed value will be hex
@@ -70,26 +88,31 @@ These functions consecutively write values and increment/decrement those alongsi
 - `LogDouble(double value)`: Logs the given double `value` to the log frame
 - `LogBool(bool value)`: Logs the given bool `value` to the log frame
 
-#### Misc. Functions
+<a id="misc_functions"></a>
+### Misc. Functions
 - bool `IsInRange(uint64_t value, uint64_t start, uint64_t end)`: Checks if value is >= start and < end. This can be used to verify pointers are within a valid range to prevent possible crashes during loading times
 <!-- uint64_t `GetModuleAddress(char* moduleName)`: returns the address of a processe's module (e.g. GetModuleAddress("mono.dll")) -->
 - `copyMemory(uint64_t source, uint64_t destination, uint32_t size)`: copies the `size` bytes of memory located at `source` ot `destination` 
 
-#### Registers
+<a id="registers"></a>
+### Registers
 These variables can be used to store and keep values across execution cycles and different cheats.
 - `INTREG00` - `INTREG31`: Integer registers
 - `NUMREG00` - `NUMREG31`: Float registers
 - `BOOLREG00` - `BOOLREG31`: Boolean registers
 
-#### Module Addresses
+<a id="get_module_addresses"></a>
+### Get Module Addresses
 Module addresses can be returned by calling the `Modules` field and the target module name in brackets. (Modules["mono.dll"])
 
-### Cheat List
+<a id="cheat_list"></a>
+## Cheat List
 A list of all saved cheats. Check each one you want to be active.
 
 <img src="MungPlex\resources\img\manual\MungPlex_cheats_01.png" height="64">
 
-### Cheat Information
+<a id="cheat_information"></a>
+## Cheat Information
 This can be used to edit an existing cheat or add a new one.
 
 <img src="MungPlex\resources\img\manual\MungPlex_cheats_02.png" height="666">
@@ -102,7 +125,8 @@ This can be used to edit an existing cheat or add a new one.
 - `Update Entry`: Updates the currently selected entry
 - `Delete Entry`: Deletes the selected cheat from the list
 
-### Old-School Cheat to Lua Cheat Conversion
+<a id="cheat_convert"></a>
+## Old-School Cheat to Lua Cheat Conversion
 This allows you to convert decrypted cheat codes to Lua. Note that some codes may not work because addresses may be shifted on emulators.
 
 <img src="MungPlex\resources\img\manual\MungPlex_cheats_04.png" width="666">
@@ -111,7 +135,8 @@ This allows you to convert decrypted cheat codes to Lua. Note that some codes ma
 - `Cheat to be converted`: The decrypted cheat code you wish to be converted
 - `Convert to Lua`: A button that does what it says
 
-### Cheat Control
+<a id="cheat_control"></a>
+## Cheat Control
 Gives you further control of the cheat(s).
 
 <img src="MungPlex\resources\img\manual\MungPlex_cheats_03.png" height="86">
