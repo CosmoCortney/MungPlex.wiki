@@ -14,14 +14,17 @@ Here you can find all relevant information to learn about game hacking and MungP
     - Data Conversion
     - Process Information (ToDo)
     - [Settings](https://github.com/CosmoCortney/MungPlex/wiki/Settings)
-  - Computer Science for Game Hacking
-    - [Numeral Systems](https://github.com/CosmoCortney/MungPlex/wiki/Numeral-Systems)
-    - [Data Types](https://github.com/CosmoCortney/MungPlex/wiki/Data-Types)
-    - [Endianness](https://github.com/CosmoCortney/MungPlex/wiki/Endianness)
-    - [Bitwise Operations](https://github.com/CosmoCortney/MungPlex/wiki/Bitwise-Operations)
-    - Processes
-    - Memory Types
-  - Generic Code Hacking
-    - [Search Options](https://github.com/CosmoCortney/MungPlex/wiki/Search-Options)
-    - [Value Search](https://github.com/CosmoCortney/MungPlex/wiki/Value-Search)
-  - Hacking Specific Systems with MungPlex
+  - Code Documentation (ToDo)
+
+- Computer Science for Game Hacking
+  - [Numeral Systems](https://github.com/CosmoCortney/MungPlex/wiki/Numeral-Systems)
+  - [Data Types](https://github.com/CosmoCortney/MungPlex/wiki/Data-Types)
+  - [Endianness](https://github.com/CosmoCortney/MungPlex/wiki/Endianness)
+  - [Bitwise Operations](https://github.com/CosmoCortney/MungPlex/wiki/Bitwise-Operations)
+  - Processes
+  - Memory Types
+
+
+- Generic Code Hacking
+  - [Search Options](https://github.com/CosmoCortney/MungPlex/wiki/Search-Options)
+  - [Value Search](https://github.com/CosmoCortney/MungPlex/wiki/Value-Search)
