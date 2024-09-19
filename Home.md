@@ -5,10 +5,10 @@ Here you can find all relevant information to learn about game hacking and MungP
 - MungPlex
   - Windows
     - [Connection](https://github.com/CosmoCortney/MungPlex/wiki/Connection-Window)
-    - Logging
+    - Logging (To Do)
     - [Search](https://github.com/CosmoCortney/MungPlex/wiki/Search%E2%80%90Window)
     - [Cheats](https://github.com/CosmoCortney/MungPlex/wiki/Cheats-Window)
-    - Pointer Search
+    - [Pointer Search](https://github.com/CosmoCortney/MungPlex/wiki/Pointer-Search)
     - Watch & Control
     - Memory Viewer
     - Data Conversion
