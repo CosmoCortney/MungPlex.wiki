@@ -11,7 +11,7 @@ Here you can find all relevant information to learn about game hacking and MungP
     - [Pointer Search](https://github.com/CosmoCortney/MungPlex/wiki/Pointer-Search)
     - [Watch & Control](https://github.com/CosmoCortney/MungPlex/wiki/Watch-&-Control)
     - Memory Viewer
-    - Data Conversion
+    - [Data Conversion](https://github.com/CosmoCortney/MungPlex/wiki/Data-Conversion)
     - Process Information (ToDo)
     - [Settings](https://github.com/CosmoCortney/MungPlex/wiki/Settings)
   - Code Documentation (ToDo)
@@ -21,8 +21,8 @@ Here you can find all relevant information to learn about game hacking and MungP
   - [Data Types](https://github.com/CosmoCortney/MungPlex/wiki/Data-Types)
   - [Endianness](https://github.com/CosmoCortney/MungPlex/wiki/Endianness)
   - [Bitwise Operations](https://github.com/CosmoCortney/MungPlex/wiki/Bitwise-Operations)
-  - Processes
-  - Memory Types
+  - Processes (ToDo)
+  - Memory Types (ToDo)
 
 
 - Generic Code Hacking
