@@ -5,18 +5,18 @@ On the top-left you will find the *Emulator* tab item.
 Below you can select the target emulator from a drop-down menu.
 As of version 2.5.0 the following emulators and systems are supported:
 - Mesen (SNES)
-- Project64 (Nintendo 64)
-- Dolphin (GameCube, Triforce, Wii, WiiWare)
-- Cemu (Wii U)
+- Project64 (N64)
+- Dolphin (GCN, Triforce, RVL)
+- Cemu (Cafe)
 - Yuzu (Switch) Experimental!
-- mGBA (GameBoy (Color/Advance))
-- melonDS (Nintendo DS)
+- mGBA (GB, GBC, GBA)
+- melonDS (NDS)
 - Lime3DS (3DS)
 - No$psx (PS1)
 - PCSX2 (PS2)
 - RPCS3 (PS3)
 - PPSSPP (PSP)
-- Fusion (Mega Drive, 32X, Mega-CD)
+- Fusion (Genesis, 32X, Mega CD)
 
 The choice of these emulators was made by considering factors like what debugging features they offer and how easily the emulated RAM, loaded ROM and game information can be found.
 Therefore an outdated emulator like Fusion has bullet-proof support where on the other hand support for frequently updated emulators like RPCS3 may need to be adjusted from time to time. Multi-platform emulators like 
@@ -52,9 +52,24 @@ If a game is not listed because it has been started after MungPlex, click *Refre
 
 Once Connected you can use MungPlex to its full power.
 
+### Connect to Real Consoles
+On the tab bay, click *Real Console* to select a connection method. As of now the following connection methods and consoles are supported.
+
+#### USB Gecko
+The [USB Gecko](https://%77%69%69brew.org/wiki/USB_Gecko) is a small hacking and debugging USB device that can be inserted into the second memory card slot of a GCN or RVL console. In order to enable communication between a console and the USB Gecko it is required to run a homebrew apps like Gecko OS, Swiss or USB Loader GX. Here are some options:
+- [Gecko OS 1.0.6d](https://www.mediafire.com/?n1nwz0k42iur6cp) for GCN
+- [Swiss](https://github.com/emukidid/swiss-gc/releases/) for GCN
+- [Gecko OS 1.9.3.1](https://%77%69%69brew.org/w/images/d/dd/Gecko1931.zip) for RVL
+- [USB Loader GX](https://github.com/%77%69%69dev/usbloadergx/releases) for RVL
+- [Nin10dont](https://%77%69%69database.de/downloads/usb-und-disk-loader/%6E%69%6E%74%65%6E%64%6F%6E%74/) for RVL, also allows you to hack Triforce arcade games
+
+
+The original USB Gecko is out of production for an eternity now but replicas are still being made! You can get yours on [webhdx' webshop](https://store.webhdx.dev/products/usb-gecko-type-c-debugging-tool-for-%67%61%6D%65%63%75%62%65-%77%69%69).
+
 ### Discord Rich Presence
 <br>
 <img src="https://github.com/user-attachments/assets/2ab9f327-71d0-4694-bc08-3b673d386dfa" width="512">
 
 You can show what you're doing with MungPlex via Discord Rich Presence. To prevent games and emulators from surpressing MungPlex from the Rich Presence, disable Rich Presence in the game's/emulator's settings.
 If you don't want to have this enabled at all you can leave this option disabled in the MungPlex settings.
+
