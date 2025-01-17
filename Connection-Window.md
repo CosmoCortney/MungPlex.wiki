@@ -35,7 +35,7 @@ Click the play button (arrow pointing to the right) to execute.
 Run this script every time you want to connect to Mesen if it is not executed automatically.
 
 #### Lime3DS
-You need a special version of Lime3DS for MungPlex to be able to connect to. You can find it [here](https://github.com/CosmoCortney/Lime3DS-for-MungPlex/releases).
+You need a special version of Lime3DS for MungPlex to be able to connect to. You can find it [here](https://github.com/CosmoCortney/MungPlex/blob/main/MungPlex/resources/Lime3DS%20for%20MungPlex%20(2024-09-20).zip).
 
 #### Yuzu
 Before connecting to Yuzu go to Yuzu's menu, then `Emulation/General/UI` and set for `Row 1 Text:` *Title Name*, and for `Row 2 Text:` *Title ID*. MungPlex requires this to be able to find Title IDs once the Game Name has been detected. If the Title ID could not be found restart the game or emulator entirely and retry.<br>
